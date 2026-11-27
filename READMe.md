@@ -1,8 +1,8 @@
-# Hi, I am [Kashish Sheoran]!
+# Hi, I am Kashish Sheoran
 
 ## About Me
 
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
 
 - Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
 
@@ -22,7 +22,7 @@
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/[username]/cse103-lab-LAB3)
+- [CSE103 Lab — LAB 3](https://github.com/kashish20080307/cse103-lab-LAB3)
 
 Git workflows, API interaction, and Markdown documentation
 
@@ -32,11 +32,8 @@ Git workflows, API interaction, and Markdown documentation
 
 ## Connect With Me
 
-- LinkedIn :[Personalize the URL for your profile.
+- LinkedIn : www.linkedin.com/in/kashish-sheoran-605a7b431
 
-www.linkedin.com/in/
-kashish-sheoran-605a7b431
-]
 
 
 - Email :2601730316@krmu.edu.in
